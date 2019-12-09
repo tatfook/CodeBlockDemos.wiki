@@ -19,9 +19,9 @@ Paracraft中内置了一种与HTML非常类似的标记语言，叫做MCML。 MC
 告示牌中，可以这样写
 ```html
 <div style="margin-left:-45px;font-size:20px;color:red">
-动态<br/>
-globalVar1<br/>
-<pe:label value="<%=globalVar1%>" getter="value"/>
+   动态<br/>
+   globalVar1<br/>
+   <pe:label value="<%=globalVar1%>" getter="value"/>
 </div>
 ```
 
@@ -32,4 +32,6 @@ for i=1,100000  do
     wait(0.5)
 end
 ```
+
+![image](https://user-images.githubusercontent.com/94537/70426695-689d6a80-1aae-11ea-94bf-b24540cef150.png)
 
