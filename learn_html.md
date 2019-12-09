@@ -10,7 +10,7 @@ HTML 是用来描述网页的一种语言。
 
 ## Paracraft中哪些地方可以用HTML
 Paracraft中内置了一种与HTML非常类似的标记语言，叫做MCML。 MCML除了支持所有常用的HTML语法， 还支持内嵌NPL代码，数据绑定等高级功能。 
-- 代码方块中：可以通过window命令，显示一个MCML窗口
+- 代码方块中：可以通过[window](Window)命令，显示一个MCML窗口
 - 告示牌中：可以直接用MCML/HTML代码
 
 > 你知道么？ Paracraft中所有的用户界面都是用MCML制作的。
