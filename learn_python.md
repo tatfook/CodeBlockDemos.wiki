@@ -4,7 +4,7 @@ Python代码方块与普通代码方块类似， 只是语法是Python语言的�
 
 - 我们建议您先学习普通代码方块: https://keepwork.com/official/paracraft/codeblock
 - 然后再学习Python：https://www.python.org/
-- Python基础教程: https://www.runoob.com/python/python-tutorial.html
+- Python基础教程: https://www.runoob.com/python3/python3-tutorial.html
 
 
 
