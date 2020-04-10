@@ -1,2 +1,2 @@
 Python 教程列表
-- [python 教程](./python/tutorial)
+- [python 教程](./python_tutorial)
