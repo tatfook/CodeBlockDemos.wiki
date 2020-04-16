@@ -5,5 +5,5 @@
 - [python 基础语法](./python_basic_syntax)
 - [python 基本数据类型](./python_data_type)
 - [python 运算符](./python_basic_operators)
-
+- [python 数字](./python_number)
 
