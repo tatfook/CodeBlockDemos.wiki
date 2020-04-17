@@ -6,4 +6,6 @@
 - [python 基本数据类型](./python_data_type)
 - [python 运算符](./python_basic_operators)
 - [python 数字](./python_number)
+- [python 字符串(TODO)](./python_string)
+- [python 列表](./python_list)
 
