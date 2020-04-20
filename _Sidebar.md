@@ -9,4 +9,6 @@
 - [python 字符串(TODO)](./python_string)
 - [python 列表](./python_list)
 - [python 元组](./python_tuple)
+- [python 字典](./python_dict)
+- [python 集合](./python_set)
 
