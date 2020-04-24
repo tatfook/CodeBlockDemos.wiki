@@ -14,4 +14,5 @@
 - [python 编程第一步](./python_step1)
 - [python 条件控制](./python_conditional_statements)
 - [python 循环语句](./python_loop)
-
+- [python 迭代器与生成器](./python_generator)
+- [python 函数](./python_function)
