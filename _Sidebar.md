@@ -17,3 +17,13 @@
 - [python 迭代器与生成器](./python_generator)
 - [python 函数](./python_function)
 - [python 数据结构](./python_data_structure)
+- [python 模块（TODO）](./python_module)
+- [python 输入输出（TODO）](./python_io)
+- [python 文件（TODO）](./python_file)
+- [python OS（TODO）](./python_os)
+- [python 错误和异常（TODO）](./python_error)
+- [python 面向对象（TODO）](./python_class)
+- [python 命名空间和作用域（TODO）](./python_scope)
+- [python 标准库（TODO）](./python_std)
+
+推荐学习经典的 [python 实例](./python_example)
